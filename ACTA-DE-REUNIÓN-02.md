@@ -3,6 +3,7 @@ Validación de requerimientos del sistema
 **Proyecto:** Desarrollo de sistema web para gestión de papelería y corresponsal bancario
 **Fecha:** 04 de marzo de 2026
 **Lugar:** Reunión con el cliente
+
 **Participantes: **
 * Cliente propietario del negocio
 * Equipo de desarrollo
