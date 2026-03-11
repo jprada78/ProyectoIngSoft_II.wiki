@@ -1,0 +1,10 @@
+### Link de Figma: [Figma](https://www.figma.com/proto/a0XmSgL7PsqCzfn2uYiiV2/Sin-t%C3%ADtulo?page-id=0%3A1&node-id=1-2&p=f&viewport=256%2C198%2C0.08&t=n8jze0Oe1nb6kYP7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2)
+<img width="1280" height="1022" alt="Inicio de Sesión" src="https://github.com/user-attachments/assets/4ba712f7-7e2f-488c-8f79-fda567771353" />
+<img width="1280" height="1478" alt="Dashboard" src="https://github.com/user-attachments/assets/18997f92-41e5-4305-af59-3a0229a674f9" />
+<img width="1280" height="1039" alt="RegistroVentas" src="https://github.com/user-attachments/assets/7f8f4588-dc0e-4fb1-b663-4f3fa200ec39" />
+<img width="1280" height="987" alt="Registrar Gasto" src="https://github.com/user-attachments/assets/97cd0e07-4a13-4b27-b2e2-1748b1bacb40" />
+<img width="1280" height="1039" alt="Inventario" src="https://github.com/user-attachments/assets/7d2ed01b-80e2-4660-a051-a7f1ea8bd7e7" />
+<img width="1280" height="1598" alt="Agregar producto" src="https://github.com/user-attachments/assets/3f40de56-f32f-4550-9715-a9fbf93a9022" />
+<img width="1280" height="1039" alt="Corresponsal" src="https://github.com/user-attachments/assets/ad160400-a151-463e-93ef-f8843a16a9e5" />
+<img width="1280" height="1039" alt="Accesos Directos" src="https://github.com/user-attachments/assets/7e9c8b23-a81f-4efb-8af4-5ed2f2e8f4ed" />
+<img width="1280" height="1152" alt="Notificaciones" src="https://github.com/user-attachments/assets/6ae0db96-52b8-4a2f-99fc-aeac5c861302" />
