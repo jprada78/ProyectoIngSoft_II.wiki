@@ -14,6 +14,9 @@
 * [LISTADO DE HISTORIAS](LISTADO-HU)
 
 ---
+### DIAGRAMAS 
+* [Diagrama Clases](DiagramaClase)
+---
 
 ### MockUps
 * [MockUps](MockUps)
