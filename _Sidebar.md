@@ -15,7 +15,9 @@
 
 ---
 ### DIAGRAMAS 
-* [Diagrama Clases](DiagramaClase)
+* [DIAGRAMA CLASES](DiagramaClase)
+* [DIAGRAMA SECUENCIAS](DiagramaSecuencia)
+* [USER FLOW](UserFlow)
 ---
 
 ### MockUps
