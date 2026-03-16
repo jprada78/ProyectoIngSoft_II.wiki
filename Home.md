@@ -4,7 +4,7 @@
 
 | Miembro | Código | Rol | Tareas |
 |---------|--------|-----|--------|
-| Sharith Santos G.| 2220242046 | Back-end developer | Desarrollar trabajos de back |
+| Sharith Santos G.| 2220242046 | Developer team | Desarrollar documentación |
 | Juan Pablo Prada | 2220232028 | Developer team | Desarrollar documentación |
 |Cristopher Santana L. | 2220232002 | Developer team | Desarollar documentación |
 | Daniel Felipe Ramirez | 2220231013 | Developer team | Desarrollar documentación | 
