@@ -25,6 +25,9 @@
 
 ---
 
+### Gestión de riesgos 
+* [Gestión de riesgos](GestionRiesgo)
+
 ### Herramientas Tecnológicas del Proyecto
 * [Herramientas](Herramientas-Tecnológicas-del-Proyecto)
 
