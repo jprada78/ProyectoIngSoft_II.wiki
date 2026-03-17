@@ -12,8 +12,6 @@ Costo Total: $0 COP
 
 El costo del proyecto es 0 debido a que:
 
-- Uso de herramientas gratuitas y open source
+- Hacemos uso de herramientas gratuitas
 
-- Plataformas con planes free suficientes
-
-- Desarrollo con fines académicos (sin remuneración económica)
+- El desarrollo es con fines académicos
