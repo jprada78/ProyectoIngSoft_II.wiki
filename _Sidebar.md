@@ -18,6 +18,7 @@
 * [DIAGRAMA CLASES](DiagramaClase)
 * [DIAGRAMA SECUENCIAS](DiagramaSecuencia)
 * [USER FLOW](User-Flow)
+* [DIAGRAMA DE CASOS DE USOS](DiagramaUMLCasosDeUsos)
 ---
 
 ### MockUps
