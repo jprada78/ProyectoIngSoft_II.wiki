@@ -26,7 +26,7 @@
 ---
 
 ### Estimación de costos 
-* [Estimación de costos](EstimacionRiesgos)
+* [Estimación de costos](Estimacion-Costos)
 ---
 
 ### Gestión de riesgos 
