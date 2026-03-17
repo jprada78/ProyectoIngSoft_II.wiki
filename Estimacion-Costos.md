@@ -6,7 +6,7 @@ Para el desarrollo del sistema Papelería SmartControl, se realizó un análisis
 
 Costo Total: $0 COP
 
-## Justificación de Costos
+### Justificación de Costos
 
 ---
 
