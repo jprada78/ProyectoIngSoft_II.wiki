@@ -8,7 +8,7 @@ Costo Total: $0 COP
 
 ## Justificación de Costos
 
---
+---
 
 El costo del proyecto es 0 debido a que:
 
