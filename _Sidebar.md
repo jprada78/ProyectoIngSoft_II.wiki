@@ -15,8 +15,8 @@
 
 ---
 ### DIAGRAMAS 
-* [DIAGRAMA CLASES](Diagrama-Clase)
-* [DIAGRAMA SECUENCIAS](Diagrama-Secuencia)
+* [DIAGRAMA CLASES](DiagramaClase)
+* [DIAGRAMA SECUENCIAS](DiagramaSecuencia)
 * [USER FLOW](User-Flow)
 ---
 
@@ -30,7 +30,7 @@
 ---
 
 ### Gestión de riesgos 
-* [Gestión de riesgos](Gestion-Riesgo)
+* [Gestión de riesgos](GestionRiesgo)
 
 ### Herramientas Tecnológicas del Proyecto
 * [Herramientas](Herramientas-Tecnológicas-del-Proyecto)
