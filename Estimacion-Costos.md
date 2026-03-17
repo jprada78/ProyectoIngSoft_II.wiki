@@ -31,7 +31,7 @@ Aunque el proyecto sea realizado por estudiantes, en una estimación real se deb
 ### Cálculo del costo por desarrollador:
 60 horas x $20.000 = $1.200.000 COP
 
-Costo total del equipo:
+### Costo total del equipo:
 $1.200.000 x 4 desarrolladores = $4.800.000 COP
 
 ## Observación
