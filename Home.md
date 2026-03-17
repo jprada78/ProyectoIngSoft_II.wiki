@@ -5,6 +5,6 @@
 | Miembro | Código | Rol | Tareas |
 |---------|--------|-----|--------|
 | Sharith Santos G.| 2220242046 | Developer team | Desarrollar documentación |
-| Juan Pablo Prada | 2220232028 | Developer team | Desarrollar documentación |
+| Juan Pablo Prada C. | 2220232028 | Developer team | Desarrollar documentación |
 |Cristopher Santana L. | 2220232002 | Developer team | Desarollar documentación |
-| Daniel Felipe Ramirez | 2220231013 | Scrum Master | Liderar y coordinar al developer team| 
+| Daniel Felipe Ramírez M. | 2220231013 | Scrum Master | Guiar al equipo de desarrollo y asegurar que todo fluya| 
