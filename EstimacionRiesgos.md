@@ -3,12 +3,13 @@
 Para el desarrollo del sistema Papelería SmartControl, se realizó un análisis de las herramientas, tecnologías y recursos necesarios.
 
 Costo Total: $0 COP
-Justificación de Costos
 
-El costo del proyecto es cero ($0) debido a:
+## Justificación de Costos
 
-Uso de herramientas gratuitas y open source
+El costo del proyecto es 0 debido a que:
 
-Plataformas con planes free suficientes
+- Uso de herramientas gratuitas y open source
 
-Desarrollo con fines académicos (sin remuneración económica)
+- Plataformas con planes free suficientes
+
+- Desarrollo con fines académicos (sin remuneración económica)
