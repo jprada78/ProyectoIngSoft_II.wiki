@@ -1,7 +1,7 @@
 | Identificador | Nombre | Descripción |
 |---------------|--------|-------------|
 | [HU001](HU001) | Registro de contraseña inicial | Como administrador del negocio quiero registrar mi contraseña por primera vez para poder acceder al sistema de administración de la papelería|
-| [HU002](HU002) | Inicio de sesión en el sistema | Como administrador del negocio quiero iniciar sesión en el sistema con usuario y contraseña para acceder de forma segura a la gestión del sistema web |
+| [HU002](HU002) | Inicio de sesión en el sistema | Como administrador del negocio quiero iniciar sesión en el sistema con una contraseña para acceder de forma segura a la gestión del sistema web |
 | [HU003](HU003) | Recuperación de contraseña | Como administrador del negocio quiero recuperar mi contraseña en caso de olvidarla para poder volver a acceder al sistema |
 | [HU004](HU004) | Registro de ventas | Como administrador del negocio quiero registrar las ventas de productos y servicios para llevar un control organizado de las transacciones |
 | [HU005](HU005) | Registro de operaciones de corresponsal bancario | Como administrador del negocio quiero registrar operaciones del corresponsal bancario para llevar control de estas transacciones dentro del sistema |
