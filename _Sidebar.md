@@ -33,8 +33,14 @@
 ### Gestión de riesgos 
 * [Gestión de riesgos](GestionRiesgo)
 
+--- 
+
 ### Herramientas Tecnológicas del Proyecto
 * [Herramientas](Herramientas-Tecnológicas-del-Proyecto)
 
 ---
+
+### Gestión de la Configuración del Software
+* [Gestión de la Configuración](Gestion-Configuración-Software)
+
 
