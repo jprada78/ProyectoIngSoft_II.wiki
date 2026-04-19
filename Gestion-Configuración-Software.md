@@ -1,0 +1,1 @@
+[Gestión de la Configuración del Software](https://docs.google.com/document/d/1JSmpIuCPD3anDSOEXz8q1AFdB0-kxkIe2vcI_XBlTmA/edit?usp=sharing)
