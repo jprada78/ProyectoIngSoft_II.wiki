@@ -43,4 +43,8 @@
 ### Gestión de la Configuración del Software
 * [Gestión de la Configuración](Gestion-Configuración-Software)
 
+---
+### Modelo ER
+* [Modelo Entidad - Relación](Modelo-E-R)
+
 
