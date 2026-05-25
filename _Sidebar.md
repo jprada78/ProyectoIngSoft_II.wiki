@@ -48,5 +48,6 @@
 * [Modelo Entidad - Relación](Modelo-E-R)
 
 ---
-
+### Guía de instalación y configuración
+* [Guía de instalación y configuración](Guía-de-Instalación-y-Configuración)
 
