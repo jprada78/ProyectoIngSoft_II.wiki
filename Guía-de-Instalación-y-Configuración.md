@@ -23,6 +23,7 @@ Antes de ejecutar el proyecto, el equipo o servidor debe tener instalado lo sigu
 Abrir una terminal y ejecutar:
 
 git clone https://github.com/USUARIO/NOMBRE-DEL-REPOSITORIO.git
+
 cd NOMBRE-DEL-REPOSITORIO
 
 Reemplazar:
@@ -40,6 +41,7 @@ El proyecto está dividido en dos partes:
 Entrar a la carpeta del backend e instalar las dependencias:
 
 cd backend
+
 npm install
 
 Si el proyecto no tiene aún node_modules, este paso es obligatorio.
@@ -65,13 +67,16 @@ Se deben crear las tablas necesarias para el funcionamiento del sistema, por eje
 * corresponsal
 * configuracion_notificaciones
 * estado_alertas_stock
+
 Si el proyecto ya incluye un script .sql, ejecutarlo directamente.
+
 Si no, se deben crear las tablas con la estructura definida en el desarrollo del proyecto.
 
 **6. Configuración de variables de entorno**
 Dentro de la carpeta backend, crear un archivo llamado:
 
 .env
+
 y agregar la configuración correspondiente.
 
 Ejemplo de archivo .env: 
@@ -121,6 +126,7 @@ Si el proyecto se ejecuta localmente o en producción, se deben agregar dominios
 Desde la carpeta backend, ejecutar:
 
 node server.js
+
 Si todo está correcto, el sistema debe mostrar en consola un mensaje similar a:
 
 Servidor corriendo en puerto 3000
@@ -129,6 +135,7 @@ Servidor corriendo en puerto 3000
 Abrir en el navegador:
 
 http://localhost:3000
+
 Desde esa ruta se cargará el frontend servido por Express.
 
 **10. Funcionalidades configuradas**
@@ -161,6 +168,7 @@ Si el sistema se va a instalar en un servidor, además de lo anterior se recomie
 
 **12. Problemas comunes**
 Error de conexión a MySQL
+
 Verificar:
 
 * host
@@ -170,6 +178,7 @@ Verificar:
 * puerto
 
 Error al iniciar sesión con Google
+
 Verificar:
 
 * proveedor Google activado en Firebase
@@ -178,6 +187,7 @@ Verificar:
 * GOOGLE_ADMIN_EMAIL configurado correctamente
 
 Error al enviar correos
+
 Verificar:
 
 * SMTP_USER
@@ -186,6 +196,7 @@ Verificar:
 * acceso SMTP de la cuenta utilizada
 
 Error al cargar inventario, ventas o dashboard
+
 Verificar:
 
 * que las tablas existan
@@ -194,13 +205,18 @@ Verificar:
 
 **13. Comandos principales**
 Instalar dependencias
+
 cd backend
+
 npm install
 
+
 Ejecutar servidor
+
 node server.js
 
 Abrir aplicación
+
 http://localhost:3000
 
 **14. Recomendaciones finales**
