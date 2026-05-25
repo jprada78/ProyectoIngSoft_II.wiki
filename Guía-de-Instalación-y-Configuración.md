@@ -1,7 +1,7 @@
-# **Objetivo**
+### **Objetivo**
 Esta guía explica cómo instalar, configurar y ejecutar el software en un computador o servidor nuevo.
 
-# **Tecnologías utilizadas**
+### **Tecnologías utilizadas**
 * Node.js
 * Express.js
 * MySQL
